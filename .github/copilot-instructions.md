@@ -14,6 +14,6 @@ Fix only a one-line direct fix yourself. Anything bigger goes back to the repo's
 
 ## Copilot finding rule
 - Every Copilot finding becomes a GitHub issue, regardless of size, labeled `copilot-finding` plus the repo/app.
-- If the fix is one direct change in small scope (one file or one logical spot, no behavior or schema change, no prod, no secrets), Copilot fixes it in a PR that says `Closes #N`; the change is still checked before merge per the brain's merge rule.
-- If it needs more than one fix, touches several files or areas, or changes behavior, schema, auth, CI or release, Copilot does not fix it. It files the issue with what it found and routes it back to that repo's owner (label `needs-owner`), who claims it in the brain.
+- If the fix is one direct change in small scope (one file or one logical spot, no behavior or schema change, no prod, no secrets), Copilot fixes it in a PR that says `Closes #N`; the change is still checked before merge per the merge rule.
+- If it needs more than one fix, touches several files or areas, or changes behavior, schema, auth, CI or release, Copilot does not fix it. It files the issue with what it found and routes it back to that repo's owner (label `needs-owner`), who claims it.
 - Copilot never deploys, never touches prod data, never rotates or reads secrets.
